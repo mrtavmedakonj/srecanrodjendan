@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Video</title>
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: #000;
+    }
+
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-wrapper {
+      width: 100vw;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      max-height: 100vh;
+      position: relative;
+    }
+
+    iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="video-wrapper">
+    <iframe
+      src="https://www.youtube.com/embed/JFAKG6sZhXI?autoplay=1&mute=1&playsinline=1&rel=0"
+      allow="autoplay; fullscreen; picture-in-picture"
+      allowfullscreen
+      playsinline>
+    </iframe>
+  </div>
+</body>
+</html>
